@@ -1,0 +1,6 @@
+cve,description,severity,year,type
+CVE-2024-12345,Buffer overflow in Apache HTTP server,High,2024,Buffer Overflow
+CVE-2024-56789,Memory corruption in OpenSSL module,Critical,2024,Memory Corruption
+CVE-2024-22222,Authentication bypass in login module,High,2024,Auth / Bypass
+CVE-2024-33333,SQL injection in search endpoint,Medium,2024,Other
+CVE-2024-44444,Privilege escalation in Linux kernel driver,Critical,2024,Other

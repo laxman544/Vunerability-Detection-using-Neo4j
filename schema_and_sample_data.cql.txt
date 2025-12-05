@@ -1,0 +1,12 @@
+CREATE CONSTRAINT host_name IF NOT EXISTS
+FOR (h:Host) REQUIRE h.name IS UNIQUE;
+
+CREATE (:Host {name: "Server1"});
+CREATE (:Host {name: "Server2"});
+CREATE (:Host {name: "DB-Server"});
+
+CREATE (:Vulnerability {CVE_ID:"CVE-2024-12345", severity:"High", description:"Buffer overflow"});
+CREATE (:Vulnerability {CVE_ID:"CVE-2024-56789", severity:"Critical", description:"Memory corruption"});
+
+MATCH (h:Host {name:"Server1"}), (v:Vulnerability {CVE_ID:"CVE-2024-12345"})
+CREATE (h)-[:HAS_VULNERABILITY]->(v);

@@ -1,0 +1,6 @@
+cve,description,year,type
+CVE-2025-11111,Authentication bypass in login module due to improper token validation,2025,Auth / Bypass
+CVE-2025-22222,Buffer overflow in XYZ API while processing long HTTP headers,2025,Buffer Overflow
+CVE-2025-33333,Memory corruption vulnerability caused by unsafe pointer operations,2025,Memory Corruption
+CVE-2025-44444,Privilege escalation issue in kernel driver of endpoint agent,2025,Other
+CVE-2025-55555,SQL injection in search endpoint due to improper input sanitization,2025,Other

@@ -1,0 +1,7 @@
+MATCH (h:Host)-[:HAS_VULNERABILITY]->(v:Vulnerability)
+RETURN h.name AS host, COUNT(v) AS vulnCount;
+
+MATCH p = shortestPath(
+  (start:Host {name:"Server1"})-[:CONNECTED_TO*1..5]-(target:Host)
+)
+RETURN start.name, target.name, length(p) AS hops;
